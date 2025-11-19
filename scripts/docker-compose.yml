@@ -1,0 +1,34 @@
+version: '3.8'
+
+services:
+  backend:
+    build:
+      context: ..
+      dockerfile: scripts/docker-backend.dockerfile
+    ports:
+      - "8000:8000"
+    environment:
+      - GEMINI_API_KEY=${GEMINI_API_KEY}
+      - FRONTEND_URL=http://localhost:3000
+      - DATABASE_URL=sqlite:///./app.db
+    volumes:
+      - ./backend/data:/app/data
+    networks:
+      - fish-it-network
+
+  frontend:
+    build:
+      context: ..
+      dockerfile: scripts/docker-frontend.dockerfile
+    ports:
+      - "3000:3000"
+    environment:
+      - NEXT_PUBLIC_API_URL=http://backend:8000
+    depends_on:
+      - backend
+    networks:
+      - fish-it-network
+
+networks:
+  fish-it-network:
+    driver: bridge

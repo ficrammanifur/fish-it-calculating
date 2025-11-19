@@ -1,0 +1,30 @@
+#!/bin/bash
+
+set -e
+
+echo "🎣 Deploying Fish It RNG Calculator Backend to Render"
+echo "====================================================="
+
+echo ""
+echo "Backend deployment guide:"
+echo "1. Push your code to GitHub:"
+echo "   git add ."
+echo "   git commit -m 'Deploy to Render'"
+echo "   git push origin main"
+echo ""
+echo "2. Visit https://render.com"
+echo "3. Create new Web Service"
+echo "4. Connect your GitHub repository"
+echo "5. Configure:"
+echo "   - Name: fish-it-rng-backend"
+echo "   - Environment: Python 3"
+echo "   - Build Command: pip install -r requirements.txt"
+echo "   - Start Command: uvicorn main:app --host 0.0.0.0 --port \$PORT"
+echo ""
+echo "6. Add environment variables:"
+echo "   - GEMINI_API_KEY=your_key"
+echo "   - FRONTEND_URL=your_vercel_url"
+echo ""
+echo "7. Click Deploy"
+echo ""
+echo "Then update NEXT_PUBLIC_API_URL in Vercel to your Render URL"

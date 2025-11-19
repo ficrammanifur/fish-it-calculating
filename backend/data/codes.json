@@ -1,0 +1,20 @@
+[
+  {
+    "code": "FISHMAS25",
+    "reward": "500 Gems + 2x XP (24 hours)",
+    "expiry_date": "2025-12-25",
+    "status": "active"
+  },
+  {
+    "code": "PURPLEMOON",
+    "reward": "250 Gems + Rare Bait Pack",
+    "expiry_date": "2025-11-30",
+    "status": "active"
+  },
+  {
+    "code": "RELEASE25",
+    "reward": "1000 Gems + Legendary Rod Skin",
+    "expiry_date": "2025-12-31",
+    "status": "active"
+  }
+]

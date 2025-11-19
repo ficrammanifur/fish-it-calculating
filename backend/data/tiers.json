@@ -1,0 +1,75 @@
+{
+  "rods": {
+    "secret_tier": [
+      {
+        "name": "Element Rod",
+        "luck": 111.1,
+        "speed": 130.0,
+        "price": 900000,
+        "locations": ["Ancient Jungle", "Sacred Temple"]
+      },
+      {
+        "name": "Ares Rod",
+        "luck": 65.0,
+        "speed": 56.0,
+        "price": 400000,
+        "locations": ["Tropical Grove"]
+      }
+    ],
+    "mythic_tier": [
+      {
+        "name": "Bamboo Rod",
+        "luck": 76.0,
+        "speed": 82.0,
+        "price": 512000,
+        "locations": ["Deep Sea", "Sacred Temple"]
+      },
+      {
+        "name": "Ghostfin Rod",
+        "luck": 61.0,
+        "speed": 186.0,
+        "price": 600000,
+        "locations": ["Deep Sea"]
+      }
+    ],
+    "legendary_tier": [
+      {
+        "name": "Hazmat Rod",
+        "luck": 38.0,
+        "speed": 32.0,
+        "price": 300000,
+        "locations": ["Traveling Merchant"]
+      },
+      {
+        "name": "Astral Rod",
+        "luck": 35.0,
+        "speed": 43.0,
+        "price": 250000,
+        "locations": ["$1M di Lost Isle"]
+      }
+    ],
+    "epic_tier": [
+      {
+        "name": "Chrome Rod",
+        "luck": 22.9,
+        "speed": 23.0,
+        "price": 190000,
+        "locations": ["Rod Store"]
+      }
+    ]
+  },
+  "enchants": [
+    {
+      "name": "Luck +5",
+      "bonus_type": "luck",
+      "value": 5.0,
+      "compatible_rods": ["All"]
+    },
+    {
+      "name": "Speed +10",
+      "bonus_type": "speed",
+      "value": 10.0,
+      "compatible_rods": ["All"]
+    }
+  ]
+}

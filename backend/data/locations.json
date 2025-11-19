@@ -1,0 +1,79 @@
+{
+  "Ocean": {
+    "name": "Ocean",
+    "description": "Starting location with balanced spawn rates",
+    "secret_boost": 1.0,
+    "recommended_rods": ["Starter Rod", "Bamboo Rod"],
+    "difficulty": "Easy"
+  },
+  "Fisherman Island": {
+    "name": "Fisherman Island",
+    "description": "Moderate difficulty, slight boost to legendary spawn",
+    "secret_boost": 1.05,
+    "recommended_rods": ["Bamboo Rod", "Angler Rod"],
+    "difficulty": "Easy"
+  },
+  "Coral Reefs": {
+    "name": "Coral Reefs",
+    "description": "High secret spawn chance, excellent for late-game farming",
+    "secret_boost": 1.10,
+    "recommended_rods": ["Astral Rod", "Hazmat Rod"],
+    "difficulty": "Hard"
+  },
+  "Lost Isle": {
+    "name": "Lost Isle",
+    "description": "Premium location with +15% secret chance boost in Phase 3",
+    "secret_boost": 1.15,
+    "recommended_rods": ["Ares Rod", "Element Rod"],
+    "difficulty": "Very Hard"
+  },
+  "Ancient Jungle": {
+    "name": "Ancient Jungle",
+    "description": "Highest secret spawn rate (20% boost), perfect for mythic farming",
+    "secret_boost": 1.20,
+    "recommended_rods": ["Ares Rod", "Ghostfin Rod"],
+    "difficulty": "Very Hard"
+  },
+  "Kohana Island": {
+    "name": "Kohana Island",
+    "description": "Balanced farming zone with moderate boosts",
+    "secret_boost": 1.08,
+    "recommended_rods": ["Angler Rod", "Fluorescent Rod"],
+    "difficulty": "Medium"
+  },
+  "Kohana Volcano": {
+    "name": "Kohana Volcano",
+    "description": "Volcanic area with slight bonuses to epic spawns",
+    "secret_boost": 1.02,
+    "recommended_rods": ["Chrome Rod", "Element Rod"],
+    "difficulty": "Medium"
+  },
+  "Tropical Grove": {
+    "name": "Tropical Grove",
+    "description": "Lush area with 15% secret boost and exclusive fish",
+    "secret_boost": 1.15,
+    "recommended_rods": ["Ares Rod", "Astral Rod"],
+    "difficulty": "Hard"
+  },
+  "Esoteric Depths": {
+    "name": "Esoteric Depths",
+    "description": "Deep underwater location with 12% secret boost",
+    "secret_boost": 1.12,
+    "recommended_rods": ["Ghostfin Rod", "Hazmat Rod"],
+    "difficulty": "Hard"
+  },
+  "Crater Island": {
+    "name": "Crater Island",
+    "description": "Small crater area with minimal bonuses",
+    "secret_boost": 1.03,
+    "recommended_rods": ["Bamboo Rod", "Angler Rod"],
+    "difficulty": "Easy"
+  },
+  "Underground Cellar": {
+    "name": "Underground Cellar",
+    "description": "Hidden underground cavern with 8% secret boost",
+    "secret_boost": 1.08,
+    "recommended_rods": ["Element Rod", "Hazmat Rod"],
+    "difficulty": "Medium"
+  }
+}
